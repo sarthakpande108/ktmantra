@@ -69,8 +69,8 @@ Below is the UI image used in the project 👇
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/<your-username>/kt-mantra.git
-cd kt-mantra
+git clone https://github.com/sarthakpande108/ktmantra.git
+cd ktmantra
 pip install -r requirements.txt
 ```
 
